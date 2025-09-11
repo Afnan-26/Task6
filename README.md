@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Afnan-26/Task6/tree/master/0009-palindrome-number) |
 | [0204-count-primes](https://github.com/Afnan-26/Task6/tree/master/0204-count-primes) |
 | [0412-fizz-buzz](https://github.com/Afnan-26/Task6/tree/master/0412-fizz-buzz) |
 | [0867-new-21-game](https://github.com/Afnan-26/Task6/tree/master/0867-new-21-game) |
